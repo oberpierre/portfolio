@@ -1,11 +1,13 @@
-+++
-date = '2025-07-22T13:34:38+02:00'
-draft = false
-title = 'Hello World'
-+++
+---
+title: "Welcome"
+date: 2025-07-22T13:34:38+02:00
+draft: false
+---
 
-## Introduction
+I am a Software Engineer specializing in building robust, data-driven applications. My focus lies in creating impactful solutions that bridge complex technical challenges with intuitive user experiences.
 
-This is **bold** text, and this is _emphasized_ text.
+Welcome to my portfolio—a companion to my CV showcasing detailed insights, technical architectures, and live demonstrations of my work.
 
-Visit the [Hugo](https://gohugo.io) website!
+## Featured Projects
+
+Feel free to browse through some of the highlight projects below, or view the complete [projects list](/projects/).
