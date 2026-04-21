@@ -7,13 +7,8 @@ summary: "Real-time metrics dashboard for business analytics."
 
 # Organization & Display
 tags: ["React", "Analytics", "Data Visualization", "D3.js"]
-categories: ["Web Applications"]
 featured: true
 weight: 10
-
-# Visuals
-showHero: true
-heroStyle: "background"
 
 # External Links (renamed to avoid automatic redirect in list views)
 links:

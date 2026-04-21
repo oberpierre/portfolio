@@ -7,13 +7,8 @@ summary: "High-performance Node.js REST API for e-commerce."
 
 # Organization & Display
 tags: ["Node.js", "Express", "PostgreSQL", "API Design"]
-categories: ["Backend Solutions"]
 featured: true
 weight: 20
-
-# Visuals
-showHero: true
-heroStyle: "background"
 
 # External Links (renamed to avoid automatic redirect in list views)
 links:

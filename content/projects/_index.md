@@ -1,4 +1,7 @@
 ---
 title: "Projects"
-layout: "list"
+
+cascade:
+  showDate: false
+  showReadingTime: false
 ---
