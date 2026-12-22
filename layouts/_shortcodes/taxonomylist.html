@@ -1,0 +1,15 @@
+{{ $context := .Page }} {{ $name := $.Get "name" | default "technologies" }} {{
+$useSecondaryColor := $.Get "useSecondaryColor" | default true }}
+
+<div class="text-neutral-700 dark:text-neutral-300">
+  <div class="flex flex-row flex-wrap items-center">
+    {{ range $taxonomy, $terms := .Site.Taxonomies }} {{ if (gt (len
+    ($context.GetTerms $taxonomy)) 0) }} {{ range $context.GetTerms $taxonomy }}
+    {{ if (eq $taxonomy $name) }}
+    <a class="relative mt-[0.5rem] me-2" href="{{ .RelPermalink }}">
+      {{ partial "badge.html" (dict "linkTitle" .LinkTitle "useSecondaryColor"
+      $useSecondaryColor) }}
+    </a>
+    {{ end }} {{ end }} {{ end }} {{ end }}
+  </div>
+</div>

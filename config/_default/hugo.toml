@@ -26,7 +26,8 @@ enableEmoji = true
   anchor = 'Center'
 
 [taxonomies]
-  tag = "tags"
+  tag = 'tags'
+  technology = 'technologies'
 
 [sitemap]
   changefreq = 'daily'

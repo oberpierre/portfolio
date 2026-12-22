@@ -1,0 +1,18 @@
+{{ $buttons := split (.Get "buttons") "," }}
+<div class="flex flex-row flex-wrap items-center gap-2">
+  {{ range $buttons }}
+  <p>
+    {{ $linkTitle := . }} {{ if (reflect.IsMap . ) }} {{ $linkTitle = .linkTitle
+    }} {{ $useSecondaryColor = cond (not .useSecondaryColor) false
+    .useSecondaryColor }} {{ end }} {{ $linkTitle | safeHTML }}
+    <a
+      class="!rounded-md bg-primary-600 px-4 py-2 !text-neutral !no-underline hover:!bg-primary-500 dark:bg-primary-800 dark:hover:!bg-primary-700"
+      href="{{ . }}"
+      target="_blank"
+      role="button"
+    >
+      {{. | safeHTML }}
+    </a>
+  </p>
+  {{ end }}
+</div>
